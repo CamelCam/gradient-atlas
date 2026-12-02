@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "gradient_atlas"
+version = "1.2.0"
+name = "Gradient Atlas"
+tagline = "Bake color ramps to a shared atlas and project UVs onto them"
+maintainer = "CTS"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+tags = ["UV", "Material"]
+
+[permissions]
+files = "Export the atlas as a PNG and models as FBX"
